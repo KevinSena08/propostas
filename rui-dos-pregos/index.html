@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-PT" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta: Rui dos Pregos, pregos e marisco em Sacavém</title>
+<meta name="description" content="Proposta de site da GestCompany para o Rui dos Pregos: cervejaria e marisqueira em Sacavém, aberta todos os dias das 12h à meia-noite.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Proposta: Rui dos Pregos, pregos e marisco em Sacavém">
+<meta property="og:description" content="Cervejaria e marisqueira em Sacavém, aberta todos os dias das 12h à meia-noite.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efe9df">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..600&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #efe9df; --p-surface: #e3ded6; --p-ink: #16213e; --p-muted: #596174;
+  --p-accent: #b3261e; --p-accent-ink: #efe9df; --p-action: #b3261e; --p-action-ink: #efe9df;
+  --p-inv-bg: #16213e; --p-inv-surface: #222d49; --p-inv-ink: #efe9df; --p-inv-muted: #94979f;
+  --p-inv-accent: #efe9df; --p-inv-accent-ink: #16213e; --p-inv-action: #efe9df; --p-inv-action-ink: #16213e;
+  --font-display: "Literata", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<style>
+  /* the client's overhead table photograph carries a delivery-app badge at its right edge: crop it out of the frame */
+  .hero--place > picture.hero__bg > img { transform: scale(1.32); transform-origin: 0% 46%; }
+  .hero-notice { font-size: 14px; color: var(--muted); }
+  .section-head .type-moment { font: var(--display-weight) clamp(44px, 7vw, 104px)/1.02 var(--font-display); letter-spacing: -0.03em; margin: 0; }
+  .section-head .type-moment a { color: inherit; text-decoration: none; }
+  .visit--card { --bg: var(--p-surface); }
+  .goods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); }
+  .goods__card { display: grid; gap: 12px; color: inherit; text-decoration: none; border-top: 1px solid var(--line); padding-top: 16px; }
+  .goods__card .pl-photo { overflow: hidden; }
+  .goods__card img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; transition: transform .4s ease; }
+  .goods__card:hover img { transform: scale(1.03); }
+  .goods__name { font: 500 16px/24px var(--font-text); }
+  .goods__meta { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 16px; line-height: 24px; }
+  .goods__meta b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+  .menu-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5); }
+  .menu-pair img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  #menu .t-label { margin-bottom: 12px; }
+  .visit .hours { white-space: nowrap; }
+  @media (max-width: 639px) { #nl-badge-frame { bottom: 84px !important; } }
+  @media (max-width: 1023px) { .goods { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 639px) {
+    .goods { gap: 16px; }
+    .goods__meta { flex-direction: column; gap: 0; }
+    .menu-pair { grid-template-columns: minmax(0, 1fr); } .menu-pair img { aspect-ratio: 4 / 3; }
+  }
+</style>
+</head>
+<body>
+<!-- type: place (restaurant: cervejaria e marisqueira)
+     deal: hero place (never dealt), nav nav-cards, close close-photo, footer footer-visit, rhythm space, buttons block,
+     mark leaf, offer pair, place composition: not used (compact page, no photographs of the room), type moment address,
+     rooms: not used. Palette: the client's own navy and red (the logo on its plates) through start.mjs brand, type literata.
+     moments: none (the kit's moments folder is not installed in this copy of the skill). -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Saltar para o conteúdo</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>Rui dos Pregos</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item">
+        <a class="nav__link" href="#menu">Menu <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#menu">
+              <div class="panel"><img class="frame__img" src="https://tb-static.uber.com/prod/image-proc/processed_images/621a835a0282f3b9fc3c34ba28e1b3c8/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Picadinho no pão com ovo estrelado"></div>
+              <span class="t-card">No pão</span>
+              <span class="t-small muted">Pregos e picadinho a partir de 5,40 €</span>
+            </a>
+            <a class="menu-card span-4" href="#menu">
+              <div class="panel"><img class="frame__img" src="https://tb-static.uber.com/prod/image-proc/processed_images/3f849f633920c32a30337baf051de4f5/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Creme de marisco com camarão e coentros"></div>
+              <span class="t-card">Sopas e petiscos</span>
+              <span class="t-small muted">Creme de marisco, polvo e búzio</span>
+            </a>
+            <a class="menu-card span-4" href="#mais-pedidos">
+              <div class="panel"><img class="frame__img" src="https://tb-static.uber.com/prod/image-proc/processed_images/8df497a7770e92ed952b47fa249d4536/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Fatia de bolo de bolacha"></div>
+              <span class="t-card">Os mais pedidos</span>
+              <span class="t-small muted">O que os clientes mais avaliam</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#mais-pedidos">Mais pedidos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Visitar</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="tel:+351218091746">Reservar mesa</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill><img src="https://tb-static.uber.com/prod/image-proc/processed_images/050a2c463faef5585143671f4e48855c/c9252e6c6cd289c588c3381bc77b1dfc.jpeg" alt="Mesa vista de cima com bacalhau, prego no pão, salada de polvo, creme de marisco e camarão nos pratos da casa" style="--ly-pos: 30% 46%" fetchpriority="high" data-source="client" data-subject="os pratos da casa na mesa"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Pregos e marisco em Sacavém</h1>
+        <p class="hero__lead">Cervejaria e marisqueira, aberta todos os dias das 12h à meia-noite.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="tel:+351218091746">Reservar mesa<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="visit-h">Onde estamos</h2>
+        <p class="type-moment"><a href="https://www.openstreetmap.org/search?query=Rua%20Cidade%20de%20Goa%20Sacav%C3%A9m">Rua Cidade de Goa, Sacavém</a></p>
+      </div>
+      <div class="grid grid--top">
+        <div class="visit visit--card span-6">
+          <p class="t-small" data-open-now></p>
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Rua Cidade de Goa<br>Sacavém, Loures</address>
+              <a class="link" href="tel:+351218091746">21 809 1746</a>
+              <a class="btn btn--secondary" href="https://www.openstreetmap.org/search?query=Rua%20Cidade%20de%20Goa%20Sacav%C3%A9m">Como chegar</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Europe/Lisbon"><dt data-days="mon-sun">Todos os dias</dt><dd>12h00 a 00h00</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>Para levar</span><span>Take-away e entregas</span></li>
+            <li><span>Lá fora</span><span>Esplanada</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.333"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/7a33d04ae56f9f5f598d1b8d4c62d1f7/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Bife à Rui dos Pregos com ovo estrelado, limão e batata frita" loading="lazy" data-source="client" data-subject="bife à casa"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div><h2 id="menu-h">O prego, no pão ou no prato</h2></div>
+        <p>Preços da casa de Sacavém. <a class="link" href="https://www.ubereats.com/pt/store/rui-dos-pregos-sacavem/CWpb5Un0WEOeynzlh6vl9Q">Menu completo</a></p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-3">
+          <p class="t-label">No pão</p>
+          <ul class="rows">
+            <li><span class="rows__name">Prego no pão</span><span class="rows__value">5,90 €</span></li>
+            <li><span class="rows__name">Prego no pão com ovo</span><span class="rows__value">6,95 €</span></li>
+            <li><span class="rows__name">Picadinho com ovo</span><span class="rows__value">5,40 €</span></li>
+            <li><span class="rows__name">Bife de peru no pão</span><span class="rows__value">5,90 €</span></li>
+          </ul>
+        </div>
+        <div class="span-3">
+          <p class="t-label">No prato</p>
+          <ul class="rows">
+            <li><span class="rows__name">Prego no prato</span><span class="rows__value">10,60 €</span></li>
+            <li><span class="rows__name">Prego com ovo</span><span class="rows__value">11,00 €</span></li>
+            <li><span class="rows__name">Bacalhau da casa</span><span class="rows__value">12,90 €</span></li>
+            <li><span class="rows__name">Bife da casa</span><span class="rows__value">19,50 €</span></li>
+          </ul>
+        </div>
+        <div class="menu-pair span-6 start-7">
+          <figure class="pl-photo"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/e9ab3596b6c0b5eb0ba5238b83d0f27e/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Prego no pão aberto ao meio sobre o bife" loading="lazy" data-source="client" data-subject="prego no pão"></figure>
+          <figure class="pl-photo"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/666318859b0130112f4ebc04c0635777/4218ca1d09174218364162cd0b1a8cc1.jpeg" alt="Prego no prato com batata frita, limão e azeitonas" loading="lazy" data-source="client" data-subject="prego no prato"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mais-pedidos" aria-labelledby="mp-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div><h2 id="mp-h">Os pratos mais pedidos</h2></div>
+        <p>Avaliações de quem pede em casa. <a class="link" href="https://www.ubereats.com/pt/store/rui-dos-pregos-sacavem/CWpb5Un0WEOeynzlh6vl9Q">Pedir em casa</a></p>
+      </div>
+      <div class="goods">
+        <a class="goods__card" href="https://www.ubereats.com/pt/store/rui-dos-pregos-sacavem/CWpb5Un0WEOeynzlh6vl9Q">
+          <figure class="pl-photo"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/1a0ee3cbbf7fc98a930322588dc3ff10/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Prego no prato com ovo estrelado, pimento e batata frita" loading="lazy" data-source="client" data-subject="prego no prato com ovo"></figure>
+          <span class="goods__name">Prego no prato com ovo</span>
+          <span class="goods__meta"><span>92% de 5101</span><b>11,00 €</b></span>
+        </a>
+        <a class="goods__card" href="https://www.ubereats.com/pt/store/rui-dos-pregos-sacavem/CWpb5Un0WEOeynzlh6vl9Q">
+          <figure class="pl-photo"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/f76068786865a4f46f6ab93855d443fb/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Bacalhau gratinado com azeitonas" loading="lazy" data-source="client" data-subject="bacalhau da casa"></figure>
+          <span class="goods__name">Bacalhau à Rui dos Pregos</span>
+          <span class="goods__meta"><span>90% de 460</span><b>12,90 €</b></span>
+        </a>
+        <a class="goods__card" href="https://www.ubereats.com/pt/store/rui-dos-pregos-sacavem/CWpb5Un0WEOeynzlh6vl9Q">
+          <figure class="pl-photo"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/0b625da3ca2d91141bc7647dba2ac146/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Salada de polvo com cebola, cenoura e azeitonas" loading="lazy" data-source="client" data-subject="salada de polvo"></figure>
+          <span class="goods__name">Salada de polvo</span>
+          <span class="goods__meta"><span>88% de 119</span><b>13,30 €</b></span>
+        </a>
+        <a class="goods__card" href="https://www.ubereats.com/pt/store/rui-dos-pregos-sacavem/CWpb5Un0WEOeynzlh6vl9Q">
+          <figure class="pl-photo"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/d8402f3089a7e83d6162b3bdb3b908ba/b4facf495c22df52f3ca635379ebe613.jpeg" alt="Polvo à lagareiro com batata a murro e brócolos" loading="lazy" data-source="client" data-subject="polvo à lagareiro"></figure>
+          <span class="goods__name">Polvo à lagareiro</span>
+          <span class="goods__meta"><span>80% de 61</span><b>19,75 €</b></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Guarde mesa para hoje</h2>
+        <p>Abertos todos os dias, das 12h à meia-noite.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="tel:+351218091746">Reservar mesa<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address"><a href="https://www.openstreetmap.org/search?query=Rua%20Cidade%20de%20Goa%20Sacav%C3%A9m">Rua Cidade de Goa, Sacavém</a></address>
+          <p>Estacionamento gratuito nas ruas à volta.</p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Horário</h3>
+          <dl class="hours" data-tz="Europe/Lisbon"><dt data-days="mon-sun">Todos os dias</dt><dd>12h00 a 00h00</dd></dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>Proposta de site feita pela GestCompany em dezembro de 2026. Não é o site oficial do Rui dos Pregos.</span>
+        <span class="credits">Fotografias e preços do Rui dos Pregos, do seu menu no Uber Eats</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" href="tel:+351218091746">Reservar mesa</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>

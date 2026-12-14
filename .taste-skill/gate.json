@@ -1,0 +1,990 @@
+{
+ "start": "2026-12-14T15:20:58.790Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-14T15:22:22.901Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 23,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-14T15:24:05.524Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 21,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-14T15:24:09.597Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 21,
+   "round": 2,
+   "reused": true,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-14T15:25:48.670Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 19,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-14T15:28:24.159Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "clinica-odivelas/index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "clínica dentária",
+  "primary": "Marcar consulta",
+  "rounds": 3,
+  "start": "2026-12-14T15:20:58.790Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "c6daa85499acae60:e5198839",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "c6daa85499acae60",
+ "page": "clinica-odivelas/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "assets",
+    "where": "(the page)",
+    "msg": "the stylesheet https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap did not load (ERR_BLOCKED_BY_ORB): everything here was measured without it",
+    "fix": "fix the path, or remove the reference",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "assets"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.hero-text.grid > div.hero__media.span-6 > img \"Design-sem-nome-3-819x1024.png\"",
+    "msg": "the picture shows nothing here: 99% of it is one colour (#ecebe7); its image Design-sem-nome-3-819x1024.png did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-text.grid > div.hero__media.span-6 > img \"Design-sem-nome-3-819x1024.png\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.people > div.person-card:nth-of-type(1) > figure.pl-photo > img \"IMG_5027-1152x1536.jpg\"",
+    "msg": "the picture shows nothing here: 97% of it is one colour (#f7f6f2); its image IMG_5027-1152x1536.jpg did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.people > div.person-card:nth-of-type(1) > figure.pl-photo > img \"IMG_5027-1152x1536.jpg\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.people > div.person-card:nth-of-type(2) > figure.pl-photo > img \"IMG_5029-1-1152x1536.jpg\"",
+    "msg": "the picture shows nothing here: 97% of it is one colour (#f7f6f2); its image IMG_5029-1-1152x1536.jpg did not load (and 1 more like it: \"IMG_5052-1-1152x1536.jpg\")",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.people > div.person-card:nth-of-type(2) > figure.pl-photo > img \"IMG_5029-1-1152x1536.jpg\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#eq-h \"Quem o vai atender\"",
+    "msg": "\"Quem o vai atender\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Dr. Paulo Farran\", \"Isabel Ramada e Elisabet\", \"Drª. Marta Lopes\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#eq-h \"Quem o vai atender\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#equipa / footer#contact",
+    "msg": "963px between these sections (never on one screen), +253% against the median 273px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#equipa / footer#contact"
+    ]
+   },
+   {
+    "check": "visual-empty",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\"",
+    "msg": "the picture clinica-dentaria-de-odivelas-300x300.png is broken (it loaded nothing): its frame shows empty",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "visual-empty"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\""
+    ]
+   },
+   {
+    "check": "visual-empty",
+    "where": "div.grid > div.span-4.stack-4 > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\"",
+    "msg": "the picture clinica-dentaria-de-odivelas-300x300.png is broken (it loaded nothing): its frame shows empty",
+    "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "visual-empty"
+    ],
+    "wheres": [
+     "div.grid > div.span-4.stack-4 > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351924208655\"",
+    "msg": "a tel: link calls a number in a real dialable format: \"tel:+351924208655\"; a visitor can dial it and reach a stranger (and 5 more like it: div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--primary, div.grid.grid--top > div.span-5.stack-5 > p > a.link, div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary, ...)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351924208655\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "div.span-2.footer__col > ul > li:nth-of-type(1) > a \"tel:+351219317194\"",
+    "msg": "a tel: link calls a number in a real dialable format: \"tel:+351219317194\"; a visitor can dial it and reach a stranger",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.span-2.footer__col > ul > li:nth-of-type(1) > a \"tel:+351219317194\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "nav",
+    "where": "header.nav.nav--split",
+    "msg": "the nav has no bar, and its pieces sit past the content's edges (24-394px against 24-366px)",
+    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav"
+    ],
+    "wheres": [
+     "header.nav.nav--split"
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "(the page)",
+    "msg": "the page is 431px wide on a 390px screen and scrolls sideways",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "header.nav.nav--split > div.wrap.nav__bar \"Saltar para o conteúdo Clínica Dentária \"",
+    "msg": "at 320px wide it runs 18px past the screen's right edge (the page is 362px wide and scrolls sideways)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar \"Saltar para o conteúdo Clínica Dentária \""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#equipa section.section \"Quem o vai atender Dois médicos \"",
+    "msg": "its content fills 47% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#equipa section.section \"Quem o vai atender Dois médicos \""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "nav actions",
+    "msg": "end at x 407, the page's right line is 366",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "nav actions"
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\"",
+    "msg": "844px tall; one screen under the nav is 933px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#equipa section.section \"Quem o vai atender Dois médicos \"",
+    "msg": "1957px, 2.10 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#equipa section.section \"Quem o vai atender Dois médicos \""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\"",
+    "msg": "ends at y 844, above the fold (933)",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\""
+    ]
+   },
+   {
+    "check": "overflow-x",
+    "where": "page",
+    "msg": "the page scrolls sideways",
+    "fix": "remove what scrolls sideways",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "overflow-x"
+    ],
+    "wheres": [
+     "page"
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\"",
+    "msg": "with a 45-character h1 (heroes.json maxChars): ends at y 844, above the fold (933)",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-maxchars"
+    ],
+    "wheres": [
+     "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\""
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "page",
+    "msg": "with a 45-character h1 the page scrolls sideways",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-maxchars"
+    ],
+    "wheres": [
+     "page"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "cta",
+    "where": "section#equipa \"Quem o vai atender\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Marcar consulta\"",
+    "msg": "\"Marcar consulta\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--split / section#tratamentos",
+    "msg": "183px between these sections, -33% against the median 273px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Horário\"",
+    "msg": "\"Horário\" goes to #contact, in the footer",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "div.wrap > div.grid.grid--top > figure.pl-photo.svc-photo > img",
+    "msg": "1 library source (unsplash): photo-1606811971618-4486d14f3f99; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Equipa\"",
+    "msg": "\"Equipa\" opens a section headed \"Quem o vai atender\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Horário\"",
+    "msg": "\"Horário\" opens a section headed \"Marque a sua consulta\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Marcar consulta\"",
+    "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right)",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "font-load",
+    "where": "h1#hero-h \"Newsreader\"",
+    "msg": "\"Newsreader\" is asked for by --font-display, the h1 and the h2s but never loaded (no font link or @font-face loads it): it shows in its fallback",
+    "fix": "load every family the type asks for: name it in the font link as start.mjs prints it, spelt as Google Fonts spells it, or ask for a family the page loads",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "font-load",
+    "where": "body \"Hanken Grotesk\"",
+    "msg": "\"Hanken Grotesk\" is asked for by --font-text and the body text but never loaded (no font link or @font-face loads it): it shows in its fallback",
+    "fix": "load every family the type asks for: name it in the font link as start.mjs prints it, spelt as Google Fonts spells it, or ask for a family the page loads",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#equipa \"Quem o vai atender\"",
+    "msg": "46% of the section is empty: 752px under its last (figure:nth-of-type(1)), in its 1620px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "footer#contact \"Marque a sua consulta\"",
+    "msg": "40% of the section is empty: 272px of empty rows between its content, 2% beside content that covers under half the container, in its 720px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Saltar para o conteúdo\"",
+    "msg": "the first Tab stop is \"Saltar para o conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"marcar consulta\"",
+    "msg": "\"marcar consulta\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#equipa \"Quem o vai atender Dois médicos dentista\"",
+    "msg": "the content fills 46.4% of the section's height (837 of 1800px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#tratamentos \"Tratamentos na clínica\"",
+    "msg": "pictures, effects and mocks cover 25% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-tile",
+    "where": "main#top > section.hero.hero--split \"Clínica dentária em Odivelas desde 1989\"",
+    "msg": "the first section is 844px tall (0.90 screens at 390x844), shorter than the screen: the first screen shows 788px of it and only 89px of the next section's ground (\"Tratamentos na clínica\"), none of its content",
+    "fix": "make the hero exactly one screen (height: 100svh) with its content between the nav and 24px above the fold",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 77,
+   "layout": 4
+  }
+ },
+ "open": [
+  {
+   "check": "assets",
+   "where": "(the page)",
+   "msg": "the stylesheet https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap did not load (ERR_BLOCKED_BY_ORB): everything here was measured without it",
+   "fix": "fix the path, or remove the reference",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "assets"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.wrap > div.hero-text.grid > div.hero__media.span-6 > img \"Design-sem-nome-3-819x1024.png\"",
+   "msg": "the picture shows nothing here: 99% of it is one colour (#ecebe7); its image Design-sem-nome-3-819x1024.png did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-text.grid > div.hero__media.span-6 > img \"Design-sem-nome-3-819x1024.png\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.people > div.person-card:nth-of-type(1) > figure.pl-photo > img \"IMG_5027-1152x1536.jpg\"",
+   "msg": "the picture shows nothing here: 97% of it is one colour (#f7f6f2); its image IMG_5027-1152x1536.jpg did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.people > div.person-card:nth-of-type(1) > figure.pl-photo > img \"IMG_5027-1152x1536.jpg\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.people > div.person-card:nth-of-type(2) > figure.pl-photo > img \"IMG_5029-1-1152x1536.jpg\"",
+   "msg": "the picture shows nothing here: 97% of it is one colour (#f7f6f2); its image IMG_5029-1-1152x1536.jpg did not load (and 1 more like it: \"IMG_5052-1-1152x1536.jpg\")",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.people > div.person-card:nth-of-type(2) > figure.pl-photo > img \"IMG_5029-1-1152x1536.jpg\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#eq-h \"Quem o vai atender\"",
+   "msg": "\"Quem o vai atender\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Dr. Paulo Farran\", \"Isabel Ramada e Elisabet\", \"Drª. Marta Lopes\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#eq-h \"Quem o vai atender\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#equipa / footer#contact",
+   "msg": "963px between these sections (never on one screen), +253% against the median 273px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#equipa / footer#contact"
+   ]
+  },
+  {
+   "check": "visual-empty",
+   "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\"",
+   "msg": "the picture clinica-dentaria-de-odivelas-300x300.png is broken (it loaded nothing): its frame shows empty",
+   "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "visual-empty"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\""
+   ]
+  },
+  {
+   "check": "visual-empty",
+   "where": "div.grid > div.span-4.stack-4 > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\"",
+   "msg": "the picture clinica-dentaria-de-odivelas-300x300.png is broken (it loaded nothing): its frame shows empty",
+   "fix": "make the visual draw at this width: a picture that loads, an effect that renders, or its still fallback; never an empty ground or frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "visual-empty"
+   ],
+   "wheres": [
+    "div.grid > div.span-4.stack-4 > a.nav__logo > img \"clinica-dentaria-de-odivelas-300x300.png\""
+   ]
+  },
+  {
+   "check": "nav",
+   "where": "header.nav.nav--split",
+   "msg": "the nav has no bar, and its pieces sit past the content's edges (24-394px against 24-366px)",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "header.nav.nav--split"
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "(the page)",
+   "msg": "the page is 431px wide on a 390px screen and scrolls sideways",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "header.nav.nav--split > div.wrap.nav__bar \"Saltar para o conteúdo Clínica Dentária \"",
+   "msg": "at 320px wide it runs 18px past the screen's right edge (the page is 362px wide and scrolls sideways)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar \"Saltar para o conteúdo Clínica Dentária \""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#equipa section.section \"Quem o vai atender Dois médicos \"",
+   "msg": "its content fills 47% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#equipa section.section \"Quem o vai atender Dois médicos \""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "nav actions",
+   "msg": "end at x 407, the page's right line is 366",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "nav actions"
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\"",
+   "msg": "844px tall; one screen under the nav is 933px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#equipa section.section \"Quem o vai atender Dois médicos \"",
+   "msg": "1957px, 2.10 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#equipa section.section \"Quem o vai atender Dois médicos \""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\"",
+   "msg": "ends at y 844, above the fold (933)",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\""
+   ]
+  },
+  {
+   "check": "overflow-x",
+   "where": "page",
+   "msg": "the page scrolls sideways",
+   "fix": "remove what scrolls sideways",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "overflow-x"
+   ],
+   "wheres": [
+    "page"
+   ]
+  },
+  {
+   "check": "hero-maxchars",
+   "where": "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\"",
+   "msg": "with a 45-character h1 (heroes.json maxChars): ends at y 844, above the fold (933)",
+   "fix": "shorten the h1 or give the hero room for the longest headline",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-maxchars"
+   ],
+   "wheres": [
+    "section.hero.hero--split section.hero.hero--split \"Acordo com o cheque-dentista Clí\""
+   ]
+  },
+  {
+   "check": "hero-maxchars",
+   "where": "page",
+   "msg": "with a 45-character h1 the page scrolls sideways",
+   "fix": "shorten the h1 or give the hero room for the longest headline",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-maxchars"
+   ],
+   "wheres": [
+    "page"
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "phone-number",
+   "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351924208655\"",
+   "msg": "a tel: link calls a number in a real dialable format: \"tel:+351924208655\"; a visitor can dial it and reach a stranger (and 5 more like it: div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--primary, div.grid.grid--top > div.span-5.stack-5 > p > a.link, div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary, ...)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351924208655\""
+   ],
+   "reason": "Real client proposal: the brief gives the clinic's own public mobile number and booking is by phone."
+  },
+  {
+   "check": "phone-number",
+   "where": "div.span-2.footer__col > ul > li:nth-of-type(1) > a \"tel:+351219317194\"",
+   "msg": "a tel: link calls a number in a real dialable format: \"tel:+351219317194\"; a visitor can dial it and reach a stranger",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.span-2.footer__col > ul > li:nth-of-type(1) > a \"tel:+351219317194\""
+   ],
+   "reason": "Real client proposal: the brief gives the clinic's own public landline from its current site."
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "The kit's assets/moments folder is not installed in this copy of the skill, so no moment can be dealt or mounted."
+  }
+ ],
+ "warnCount": 18,
+ "at": "2026-12-14T15:25:48.671Z",
+ "openTold": true
+}

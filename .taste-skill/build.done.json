@@ -1,0 +1,11 @@
+{
+ "page": "clinica-odivelas/index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "clínica dentária",
+ "primary": "Marcar consulta",
+ "rounds": 3,
+ "start": "2026-12-14T15:20:58.790Z",
+ "by": "gate.mjs --start"
+}
