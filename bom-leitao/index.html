@@ -41,16 +41,18 @@
   .menu-pair img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
   #ementa .t-label { margin-bottom: 12px; }
   .bl-bleed { margin-top: var(--s-6); }
-  .bl-bleed img { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); height: 560px; object-fit: cover; display: block; }
+  .bl-bleed { margin-bottom: 0; } .bl-bleed img { width: 100%; height: 560px; object-fit: cover; display: block; }
   .bl-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); margin-top: var(--s-6); }
   .bl-facts p { margin: 0; font-size: 16px; line-height: 24px; border-top: 1px solid var(--line); padding-top: 12px; }
   .bl-facts b { display: block; font: 400 24px/32px var(--font-display); margin-bottom: 4px; }
   .close-word__name { font: var(--display-weight) clamp(56px, 11vw, 170px)/0.95 var(--font-display); letter-spacing: -0.035em; margin: var(--s-6) 0 0; }
   .visit .hours { white-space: normal; }
+  #visit .visit__cols { grid-template-columns: minmax(0, 1fr); display: grid; gap: 24px; }
+  .menu-pair figure { aspect-ratio: 4 / 5; margin: 0; } .menu-pair figure img { height: 100%; aspect-ratio: auto; }
   .visit .hours dd, .visit .hours dt { white-space: normal; min-width: 0; }
   @media (max-width: 1023px) { .bl-facts { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 639px) {
-    .menu-pair { grid-template-columns: minmax(0, 1fr); } .menu-pair img { aspect-ratio: 4 / 3; }
+    .menu-pair { grid-template-columns: minmax(0, 1fr); } .menu-pair figure { aspect-ratio: 4 / 3; }
     .bl-bleed img { height: auto; aspect-ratio: 4 / 5; }
   }
 </style>
@@ -156,7 +158,9 @@
         <div><h2 id="sala-h">Uma sala para festas e almoços de empresa</h2></div>
         <p>Aniversários, jantares de grupo e apresentações. <a class="link" href="mailto:restbomleitao@gmail.com">Pedir data por email</a></p>
       </div>
-      <figure class="pl-photo bl-bleed"><img src="https://images.unsplash.com/photo-1758243488328-148e39e5e6b1?auto=format&fit=crop&w=2400&q=80" alt="Sala de restaurante rústica com mesas de madeira e janelas grandes" loading="lazy" data-source="library" data-subject="sala de jantar (provisória)"></figure>
+    </div>
+    <figure class="pl-photo bl-bleed"><img src="https://images.unsplash.com/photo-1758243488328-148e39e5e6b1?auto=format&fit=crop&w=2400&q=80" alt="Sala de restaurante rústica com mesas de madeira e janelas grandes" loading="lazy" data-source="library" data-subject="sala de jantar (provisória)"></figure>
+    <div class="wrap">
       <div class="bl-facts">
         <p><b>Cerca de 100 lugares</b>Espaço amplo e confortável numa só sala.</p>
         <p><b>Festas e empresas</b>Aniversários, festas de empresa e cocktails de apresentação.</p>

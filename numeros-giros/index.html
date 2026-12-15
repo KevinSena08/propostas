@@ -43,6 +43,7 @@
   .ng-cols li { border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding-top: 8px; font-size: 16px; line-height: 24px; }
   .ng-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); margin-top: var(--s-7); }
   .ng-pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .ng-tall img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
   .ng-where address { font-style: normal; font-size: 20px; line-height: 30px; }
   @media (max-width: 1023px) { .ng-cols { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 639px) { .ng-pair { grid-template-columns: minmax(0, 1fr); } }
@@ -100,15 +101,13 @@
       <div class="span-6 stack-5 ng-where">
         <div class="section-head"><h2 id="onde-h">A dois passos do metro de Odivelas</h2><p>Para esclarecimentos, marque uma reunião no gabinete.</p></div>
         <address><a class="link" href="https://www.openstreetmap.org/search?query=Rua%20Jos%C3%A9%20Gomes%20Monteiro%20Odivelas">Rua José Gomes Monteiro, Odivelas</a></address>
-      </div>
-      <div class="span-5 start-8 stack-4">
-        <h3>Contactos</h3>
         <ul class="rows">
           <li><span class="rows__name">Telefone</span><span class="rows__value"><a class="link" href="tel:+351219311012">21 931 10 12</a></span></li>
           <li><span class="rows__name">Email</span><span class="rows__value"><a class="link" href="mailto:numerosgiros@gmail.com">numerosgiros@gmail.com</a></span></li>
           <li><span class="rows__name">Facebook</span><span class="rows__value"><a class="link" href="https://www.facebook.com/numeros.g.lda">Números Giros</a></span></li>
         </ul>
       </div>
+      <figure class="pl-photo ng-tall span-5 start-8"><img src="https://images.unsplash.com/photo-1713461983836-de0a45009424?auto=format&fit=crop&w=1000&q=80" alt="Mão a apontar para uma calculadora ao lado de gráficos impressos e de um ecrã" loading="lazy" data-source="library" data-subject="análise de contas (provisória)"></figure>
     </div></div>
   </section>
 </main>

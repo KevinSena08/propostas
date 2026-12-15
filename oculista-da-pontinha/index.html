@@ -36,7 +36,9 @@
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <style>
-  .hero--split .hero__media img { object-fit: cover; }
+  .hero--split .hero__media { height: auto; align-self: center; }
+  .hero--split .hero__media img { height: auto; aspect-ratio: 1024 / 471; object-fit: cover; }
+  #visit .visit__cols { grid-template-columns: minmax(0, 1fr); display: grid; gap: 24px; }
   .visit--card { --bg: var(--p-surface); }
   .op-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); margin-top: var(--s-6); }
   .op-pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
