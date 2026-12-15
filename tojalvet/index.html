@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-PT" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta: TojalVet, clínica veterinária em Santo Antão do Tojal</title>
+<meta name="description" content="Proposta de site da GestCompany para o Centro Médico Veterinário TojalVet: consultas, vacinas, cirurgias, banhos e tosquias em Santo Antão do Tojal, Loures.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Proposta: TojalVet, clínica veterinária em Santo Antão do Tojal">
+<meta property="og:description" content="Consultas, vacinas, cirurgias, banhos e tosquias em Santo Antão do Tojal, Loures.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f9fa">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f7f9fa; --p-surface: #ecf0f2; --p-ink: #1f3038; --p-muted: #5d6b72;
+  --p-accent: #0d7480; --p-accent-ink: #ffffff; --p-action: #0d7480; --p-action-ink: #ffffff;
+  --p-inv-bg: #1f3038; --p-inv-surface: #2c3c44; --p-inv-ink: #f7f9fa; --p-inv-muted: #9ea7ab;
+  --p-inv-accent: #f7f9fa; --p-inv-accent-ink: #1f3038; --p-inv-action: #f7f9fa; --p-inv-action-ink: #1f3038;
+  --font-display: "Work Sans", system-ui, sans-serif;
+  --font-text: "Work Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<style>
+  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: 16px; line-height: 24px; margin-top: 2px; }
+  .tv-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  .tv-wide img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+  .tv-shop { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+  .tv-shop li { border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); padding-top: 10px; font-size: 16px; line-height: 24px; }
+  .visit-card { background: var(--p-surface); padding: 40px; display: grid; gap: 24px; }
+  .visit-card address { font-style: normal; font-size: 20px; line-height: 30px; }
+  .hours dd, .hours dt { white-space: normal; min-width: 0; }
+  .closing__links .hours { max-width: 100%; }
+  @media (max-width: 639px) { .tv-photo img, .tv-wide img { aspect-ratio: 4 / 3; } .visit-card { padding: 24px; } .tv-shop { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 479px) { .closing__links .grid > * { grid-column: 1 / -1; } }
+</style>
+</head>
+<body>
+<!-- type: service (clínica veterinária)
+     deal: hero film (no film: a strong photograph with a calm dark foot), nav nav-mega (one panel: Serviços), close close-photo,
+     footer footer-dark, rhythm dark-band, buttons arrow, mark arc. Palette cool-white-slate (a clean clinical white with a
+     calm teal, the colour of a vet's consulting room), type work-sans.
+     Photographs: stand-ins from Unsplash (the clinic's current site only has old stock pictures). moments: none (assets/moments missing in this copy of the skill). -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Saltar para o conteúdo</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>TojalVet</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item">
+        <a class="nav__link" href="#servicos">Serviços <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#servicos"><span class="t-card">Consultas e vacinas</span><span class="t-small muted">Clínica geral, vacinação, nutrição e comportamento</span></a>
+            <a class="menu-card span-4" href="#servicos"><span class="t-card">Cirurgias e exames</span><span class="t-small muted">Cirurgia e exames de diagnóstico na clínica</span></a>
+            <a class="menu-card span-4" href="#banhos"><span class="t-card">Banhos e pet shop</span><span class="t-small muted">Banhos, tosquias, ração e acessórios</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#banhos">Banhos e tosquias</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Horário</a></div>
+    </nav>
+    <div class="nav__actions"><a class="btn btn--primary" href="tel:+351919448824">Ligar para marcar</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__media hero__fill">
+        <img src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?auto=format&fit=crop&w=2000&q=80" alt="Veterinário de bata branca a observar um dachshund preto e castanho" style="--ly-pos: 50% 40%; --ly-pos-phone: 40% 50%" fetchpriority="high" data-source="library" data-subject="consulta veterinária (provisória)">
+        <div class="hero__over">
+          <div>
+            <h1 id="hero-h">Clínica veterinária em Santo Antão do Tojal</h1>
+            <p class="hero__lead">Consultas, vacinas, cirurgias, banhos e tosquias, de segunda a sábado. Marcações pelo 91 944 88 24.</p>
+            <div class="btn-row"><a class="btn btn--primary" href="tel:+351919448824">Ligar para marcar<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#servicos">Ver serviços</a></div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="servicos" aria-labelledby="servicos-h">
+    <div class="wrap"><div class="grid grid--top">
+      <div class="span-5 stack-5">
+        <div class="section-head"><h2 id="servicos-h">Os cuidados que o seu animal precisa</h2><p>Da primeira vacina à cirurgia, no mesmo consultório.</p></div>
+        <ul class="rows">
+          <li><span class="rows__name">Clínica geral<small>Consultas para cães e gatos</small></span></li>
+          <li><span class="rows__name">Vacinação<small>O plano de vacinas ao longo da vida</small></span></li>
+          <li><span class="rows__name">Cirurgias<small>Cirurgia em diversas áreas</small></span></li>
+          <li><span class="rows__name">Exames de diagnóstico<small>Para saber o que se passa antes de tratar</small></span></li>
+          <li><span class="rows__name">Nutrição e comportamento<small>Peso, alimentação e hábitos em casa</small></span></li>
+        </ul>
+        <p><a class="link" href="mailto:geral@tojalvet.com">Fazer uma pergunta por email</a></p>
+      </div>
+      <figure class="pl-photo tv-photo span-6 start-7"><img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=1200&q=80" alt="Veterinária a segurar com cuidado um gato malhado" loading="lazy" data-source="library" data-subject="consulta a um gato (provisória)"></figure>
+    </div></div>
+  </section>
+
+  <section class="section ground-inverse" id="banhos" aria-labelledby="banhos-h">
+    <div class="wrap"><div class="grid grid--top">
+      <figure class="pl-photo tv-photo span-6"><img src="https://images.unsplash.com/photo-1719464454959-9cf304ef4774?auto=format&fit=crop&w=1200&q=80" alt="Cão pequeno de pelo branco a ser aparado com uma tesoura" loading="lazy" data-source="library" data-subject="tosquia (provisória)"></figure>
+      <div class="span-5 start-8 stack-5">
+        <div class="section-head"><h2 id="banhos-h">Banhos, tosquias e pet shop</h2><p>Estética canina com marcação, e a loja para não sair sem o que falta em casa.</p></div>
+        <ul class="tv-shop">
+          <li>Banhos</li><li>Tosquias</li><li>Ração</li><li>Camas</li><li>Bebedouros</li><li>Brinquedos</li>
+        </ul>
+        <p><a class="link" href="tel:+351919448824">Marcar banho pelo 91 944 88 24</a></p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" aria-labelledby="visit-h">
+    <div class="wrap"><div class="grid grid--top">
+      <div class="span-6 stack-5">
+        <div class="section-head"><h2 id="visit-h">Horário e morada</h2><p>Fechamos ao domingo e à hora de almoço.</p></div>
+        <div class="visit-card">
+          <address><a class="link" href="https://www.openstreetmap.org/search?query=Rua%20dos%20Arneiros%20Santo%20Ant%C3%A3o%20do%20Tojal">Rua dos Arneiros, Santo Antão do Tojal</a></address>
+          <dl class="hours" data-tz="Europe/Lisbon">
+            <dt data-days="mon-fri">Segunda a sexta</dt><dd>10h30 às 12h30 e 15h às 20h</dd>
+            <dt data-days="sat">Sábado</dt><dd>10h às 12h30</dd>
+          </dl>
+          <p><a class="link" href="tel:+351919448824">91 944 88 24</a> · <a class="link" href="mailto:geral@tojalvet.com">geral@tojalvet.com</a></p>
+        </div>
+      </div>
+      <figure class="pl-photo tv-wide span-6 start-7"><img src="https://images.unsplash.com/photo-1654895716780-b4664497420d?auto=format&fit=crop&w=1200&q=80" alt="Cão pequeno de pelo claro ao colo, numa sala de consulta" loading="lazy" data-source="library" data-subject="cão na consulta (provisória)"></figure>
+    </div></div>
+  </section>
+</main>
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Marque a próxima consulta</h2><p class="t-lead">Ligue de segunda a sábado, nas horas de abertura.</p></div>
+        <a class="btn btn--primary" href="tel:+351919448824">Ligar para marcar<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="https://images.unsplash.com/photo-1770836037289-e00e5f351d11?auto=format&fit=crop&w=1800&q=80" alt="Cão deitado na mesa de exame enquanto a veterinária o examina" loading="lazy" style="--pos: 50% 50%" data-source="library" data-subject="exame (provisória)"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4"><a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>TojalVet</a><p class="footer__lede">Centro Médico Veterinário em Santo Antão do Tojal, Loures.</p></div>
+        <div class="span-4 footer__col"><h3>Contactos</h3><ul><li><a href="tel:+351919448824">91 944 88 24</a></li><li><a href="mailto:geral@tojalvet.com">geral@tojalvet.com</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Páginas</h3><ul><li><a href="#servicos">Serviços</a></li><li><a href="#banhos">Banhos e tosquias</a></li><li><a href="https://www.livroreclamacoes.pt">Livro de reclamações</a></li></ul></div>
+      </div>
+      <div class="footer__legal"><span>Proposta de site feita pela GestCompany em dezembro de 2026. Não é o site oficial do TojalVet.</span><span class="credits">Fotografias provisórias via Unsplash</span></div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Ações rápidas"><a class="btn btn--primary" href="tel:+351919448824">Ligar para marcar</a></nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>
