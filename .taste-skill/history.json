@@ -1,0 +1,43 @@
+{
+  "palettes": [
+    "cool-white-slate",
+    "three-stones",
+    "chalk-tomato",
+    "putty-black-teal",
+    "oxblood-grey",
+    "steel-orange",
+    "white-link-blue"
+  ],
+  "types": [
+    "work-sans",
+    "zilla",
+    "source-serif",
+    "hanken",
+    "work-sans",
+    "figtree",
+    "zilla"
+  ],
+  "dealt": [
+    "source-serif",
+    "figtree",
+    "gabarito",
+    "work-sans",
+    "newsreader",
+    "instrument-serif",
+    "zilla",
+    "literata",
+    "outfit",
+    "hanken",
+    "source-serif",
+    "figtree",
+    "work-sans",
+    "literata",
+    "outfit",
+    "figtree",
+    "fraunces",
+    "nunito",
+    "zilla",
+    "newsreader",
+    "hanken"
+  ]
+}

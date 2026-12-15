@@ -1,7 +1,22 @@
 [
- {"check":"visual-empty","target":"a.nav__logo > img clinica-dentaria-de-odivelas-300x300.png","reason":"The client's own logo loads in a real browser (checked at 1440 and 375); this workspace's network blocks clinicadentaria-odivelas.com, so the headless check sees nothing."},
- {"check":"phone-number","target":"tel:+351924208655","reason":"Real client proposal: the brief gives the clinic's own public mobile number and booking is by phone."},
- {"check":"phone-number","target":"tel:+351219317194","reason":"Real client proposal: the brief gives the clinic's own public landline from its current site."},
- {"check":"moment-none","target":"(the page)","reason":"The kit's assets/moments folder is not installed in this copy of the skill, so no moment can be dealt or mounted."},
- {"check":"scroll-reveal","target":"div.span-2.footer__col > ul > li:nth-of-type(2) > a","reason":"A kit link colour transition (motion.js), not page code; the page adds no reveal of its own."}
+ {
+  "check": "moment-none",
+  "target": "(the page)",
+  "reason": "The kit's assets/moments folder is not installed in this copy of the skill, so no moment can be dealt or mounted."
+ },
+ {
+  "check": "phone-number",
+  "target": "tel:+351919448824",
+  "reason": "Real client proposal: the brief is to use the business's own public phone number, the clinic books by phone."
+ },
+ {
+  "check": "scroll-reveal",
+  "target": "a.link",
+  "reason": "A kit link colour transition (motion.js), not page code; the page adds no reveal of its own."
+ },
+ {
+  "check": "scroll-reveal",
+  "target": "a.btn.btn--primary",
+  "reason": "A kit button colour transition (motion.js), not page code; the page adds no reveal of its own."
+ }
 ]
