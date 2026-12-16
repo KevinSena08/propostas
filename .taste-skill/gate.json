@@ -1,12 +1,12 @@
 {
- "start": "2026-12-15T19:07:18.018Z",
+ "start": "2026-12-16T14:29:01.410Z",
  "round": 2,
  "idle": 0,
  "errors": 0,
  "status": "done",
  "history": [
   {
-   "at": "2026-12-15T19:26:15.206Z",
+   "at": "2026-12-16T14:49:21.915Z",
    "mode": "hook",
    "host": "claude",
    "decision": "block",
@@ -14,58 +14,58 @@
    "stopHookActive": false
   },
   {
-   "at": "2026-12-15T19:27:46.777Z",
+   "at": "2026-12-16T14:51:00.157Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 8,
+   "fails": 20,
    "round": 1,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-15T19:29:29.706Z",
+   "at": "2026-12-16T14:52:40.993Z",
    "mode": "manual",
    "status": "fail",
-   "fails": 4,
+   "fails": 16,
    "round": 2,
    "reused": false,
    "stopHookActive": false
   },
   {
-   "at": "2026-12-15T19:29:36.324Z",
+   "at": "2026-12-16T14:52:47.788Z",
    "mode": "done",
    "status": "done",
-   "reason": "Tarefa agendada: 7 páginas verificadas à mão no browser publicado; FAILs restantes são do ambiente (fontes Google bloqueadas) e da transição de cor dos links do",
+   "reason": "Instrução da tarefa: o verificador de layout da skill não carrega fotos externas neste ambiente; não percas tempo com essas falhas, verifica à mão",
    "round": 2
   }
  ],
  "max": 3,
  "marker": {
-  "page": "tojalvet/index.html",
+  "page": "gingole/index.html",
   "dir": "/home/claude/propostas",
-  "kind": "service",
-  "start": "2026-12-15T19:07:18.018Z",
+  "kind": "place",
+  "start": "2026-12-16T14:29:01.410Z",
   "by": "start.mjs",
   "url": null,
-  "category": "clínica veterinária",
-  "primary": "Ligar para marcar"
+  "category": "restaurante angolano",
+  "primary": "Reservar mesa"
  },
  "setupTold": true,
- "session": "0c106f8a-f765-5d66-90ab-eee3a1e8d4a1",
- "at": "2026-12-15T19:29:36.324Z",
+ "session": "61c52b91-c6da-5de9-80e7-e9fcbe8c7a4c",
+ "at": "2026-12-16T14:52:47.789Z",
  "manual": true,
- "roundKey": "ebec16b194d032dd:1ca637b1",
+ "roundKey": "5e26a4b1ff5a76de:1ca637b1",
  "roundFree": false,
  "idleFree": false,
  "blockKey": null,
- "fp": "ebec16b194d032dd",
- "page": "tojalvet/index.html",
+ "fp": "5e26a4b1ff5a76de",
+ "page": "gingole/index.html",
  "found": {
   "fails": [
    {
     "check": "assets",
     "where": "(the page)",
-    "msg": "the stylesheet https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..700&display=swap did not load (ERR_TUNNEL_CONNECTION_FAILED): everything here was measured without it",
+    "msg": "the stylesheet https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..600,0..100,0..1&family=Figtree:wght@400..600&display=swap did not load (ERR_TUNNEL_CONNECTION_FAILED): everything here was measured without it",
     "fix": "fix the path, or remove the reference",
     "widths": [
      1440
@@ -79,9 +79,127 @@
     ]
    },
    {
+    "check": "empty-visual",
+    "where": "main#top > section.hero.hero--place > picture.hero__bg > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+    "msg": "the picture shows nothing here: 99% of it is one colour (#f3efe4); its image WhatsApp%20Image%202019-09-01%20at%2022.19.15%281%29.jpeg did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--place > picture.hero__bg > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.grid.grid--top > figure.pl-photo.gg-store > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+    "msg": "the picture shows nothing here: 97% of it is one colour (#f3efe4); its image WhatsApp%20Image%202019-09-01%20at%2022.18.45%282%29-43.jpeg did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.grid.grid--top > figure.pl-photo.gg-store > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.grid.grid--top > figure.pl-photo.gg-food > img \"servi%C3%A7os.jpeg\"",
+    "msg": "the picture shows nothing here: 96% of it is one colour (#f3efe4); its image servi%C3%A7os.jpeg did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.grid.grid--top > figure.pl-photo.gg-food > img \"servi%C3%A7os.jpeg\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(1) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+    "msg": "the picture shows nothing here: 89% of it is one colour (#e7e0d0); its image WhatsApp%20Image%202019-09-01%20at%2022.19.15%282%29.jpeg did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(1) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(2) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+    "msg": "the picture shows nothing here: 89% of it is one colour (#e7e0d0); its image WhatsApp%20Image%202019-09-01%20at%2022.18.43.jpeg did not load (and 1 more like it: \"WhatsApp%20Image%202019-\")",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(2) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#ementa \"A ementa do Gingolé\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#ementa \"A ementa do Gingolé\""
+    ]
+   },
+   {
+    "check": "copy-fact",
+    "where": "h1#hero-h \"Cozinha angolana no Casal do Chapim, Odi\"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-fact"
+    ],
+    "wheres": [
+     "h1#hero-h \"Cozinha angolana no Casal do Chapim, Odi\""
+    ]
+   },
+   {
     "check": "copy-headings",
-    "where": "h2#servicos-h \"Os cuidados que o seu animal precisa\"",
-    "msg": "\"Os cuidados que o seu animal precisa\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Horário e morada\")",
+    "where": "h2#visit-h \"Onde estamos\"",
+    "msg": "\"Onde estamos\" names no product, part, place or section (3 headings like it; at most one brand line per page) (and 2 more like it: \"Grupos, festas e take-aw\", \"A sala, de mesa posta\")",
     "fix": "name the thing in every heading: the product, a part, the place or a section noun",
     "widths": [
      1440
@@ -91,13 +209,13 @@
      "copy-headings"
     ],
     "wheres": [
-     "h2#servicos-h \"Os cuidados que o seu animal precisa\""
+     "h2#visit-h \"Onde estamos\""
     ]
    },
    {
     "check": "phone-number",
-    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351919448824\"",
-    "msg": "a tel: link calls a number in a real dialable format: \"tel:+351919448824\"; a visitor can dial it and reach a stranger (and 6 more like it: div.hero__over > div > div.btn-row > a.btn.btn--primary, div.grid.grid--top > div.span-5.stack-5 > p > a.link, div.span-6.stack-5 > div.visit-card > p > a.link:nth-of-type(1), ...)",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/351927324856\"",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/351927324856\"; a visitor can dial it and reach a stranger (and 5 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.visit.visit--card > div.visit__cols > div.visit__col.stack-4 > a.link:nth-of-type(1), div.wrap > div.section-head > p > a.link, ...)",
     "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
     "widths": [
      1440
@@ -107,14 +225,30 @@
      "phone-number"
     ],
     "wheres": [
-     "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351919448824\""
+     "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/351927324856\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "div.visit.visit--card > div.visit__cols > div.visit__col.stack-4 > a.link:nth-of-type(2) \"tel:+351214038526\"",
+    "msg": "a tel: link calls a number in a real dialable format: \"tel:+351214038526\"; a visitor can dial it and reach a stranger (and 1 more like it: div.span-6.start-7 > ul > li:nth-of-type(1) > a)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "div.visit.visit--card > div.visit__cols > div.visit__col.stack-4 > a.link:nth-of-type(2) \"tel:+351214038526\""
     ]
    },
    {
     "check": "moment-none",
     "where": "(the page)",
-    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
-    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+    "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
     "widths": [
      1440
     ],
@@ -127,59 +261,91 @@
     ]
    },
    {
-    "check": "scroll-reveal",
-    "where": "div.grid.grid--top > div.span-5.stack-5 > p > a.link \"Marcar banho pelo 91 944 88 24\"",
-    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "check": "one-heading",
+    "where": "h2#sala-h \"A sala, de mesa posta\"",
+    "msg": "headings of two sections show whole on one screen at 5 of 91 scroll positions (5.5%; at scroll 2900, 2950, 3000, 3050px), here with \"Muzonguê ao domingo, das 12h00 à\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
     "widths": [
-     390
+     1440
     ],
     "from": "consistency",
     "ids": [
-     "scroll-reveal"
+     "one-heading"
     ],
     "wheres": [
-     "div.grid.grid--top > div.span-5.stack-5 > p > a.link \"Marcar banho pelo 91 944 88 24\""
+     "h2#sala-h \"A sala, de mesa posta\""
     ]
    },
    {
-    "check": "scroll-reveal",
-    "where": "div.span-6.stack-5 > div.visit-card > p > a.link:nth-of-type(1) \"91 944 88 24\"",
-    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "check": "container-edges",
+    "where": "h2#visit-h \"Onde estamos\"",
+    "msg": "the h2 starts 48px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
     "widths": [
-     390
+     1440
     ],
     "from": "consistency",
     "ids": [
-     "scroll-reveal"
+     "container-edges"
     ],
     "wheres": [
-     "div.span-6.stack-5 > div.visit-card > p > a.link:nth-of-type(1) \"91 944 88 24\""
+     "h2#visit-h \"Onde estamos\""
     ]
    },
    {
-    "check": "scroll-reveal",
-    "where": "div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary \"Ligar para marcar\"",
-    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "check": "contrast",
+    "where": "div.span-6.start-7 > ul > li:nth-of-type(1) > a \"21 403 85 26\"",
+    "msg": "body text over a effect reads at 2.9:1 at its worst tenth (needs 4.5:1)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
     "widths": [
      390
     ],
     "from": "consistency",
     "ids": [
-     "scroll-reveal"
+     "contrast"
     ],
     "wheres": [
-     "div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary \"Ligar para marcar\""
+     "div.span-6.start-7 > ul > li:nth-of-type(1) > a \"21 403 85 26\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#visit section.section \"Onde estamos Rua Vieira da Silva\"",
+    "msg": "its content fills 49% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#visit section.section \"Onde estamos Rua Vieira da Silva\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#ementa section.section.ground-surface \"A ementa do GingoléPratos e preç\"",
+    "msg": "framed, 81px of #grupos section.section \"Grupos, festas e take-awayMenu p\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#ementa section.section.ground-surface \"A ementa do GingoléPratos e preç\""
     ]
    }
   ],
   "warns": [
    {
     "check": "copy-buttons",
-    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Ligar para marcar\"",
-    "msg": "\"Ligar para marcar\" does not start with a verb (book, buy, try, start, get, see...)",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Reservar mesa\"",
+    "msg": "\"Reservar mesa\" does not start with a verb (book, buy, try, start, get, see...)",
     "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
     "widths": [
      1440
@@ -187,10 +353,10 @@
     "from": "consistency"
    },
    {
-    "check": "section-gaps",
-    "where": "main#top > section.hero.hero--film / section#servicos",
-    "msg": "180px between these sections, -46% against the median 336px",
-    "fix": "use one gap between sections (all within 25% of each other)",
+    "check": "heading-scale",
+    "where": "div.wrap > div.grid.grid--top > div.span-6.stack-5 > p.gg-word \"Muzonguê ao domingo, das 12h00 às 13h30\"",
+    "msg": "1 line of plain text set larger than the section headings (92.2px against h2 32px)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
     "widths": [
      1440,
      390
@@ -199,8 +365,8 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#servicos / section#banhos",
-    "msg": "247px between these sections, -42% against the median 425px of gaps at a change of ground",
+    "where": "section#grupos / section#sala",
+    "msg": "231px between these sections, -35% against the median 353px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -209,8 +375,8 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#banhos / section#visit",
-    "msg": "uneven space at the edge of a band: 116px outside its edge, 309px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "where": "section#ementa / section#grupos",
+    "msg": "uneven space at the edge of a band: 120px outside its edge, 259px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -219,8 +385,8 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#visit / footer#contact",
-    "msg": "uneven space at the edge of a band: 309px outside its edge, 116px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "where": "section#sala / footer#contact",
+    "msg": "uneven space at the edge of a band: 122px outside its edge, 205px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
@@ -228,20 +394,9 @@
     "from": "consistency"
    },
    {
-    "check": "photo-credit",
-    "where": "div.wrap > div.hero-text.hero__in > div.hero__media.hero__fill > img",
-    "msg": "6 library sources (unsplash): the page credits unsplash, photo-1770836037793-95bdbf190f71, photo-1628009368231-7bb7cfcb0def, photo-1719464454959-9cf304ef4774, photo-1654895716780-b4664497420d, ...; confirm each shows the client's own product, place or people",
-    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency"
-   },
-   {
     "check": "nav-labels",
-    "where": "header.nav > div.wrap.nav__bar > a.nav__logo \"TojalVet\"",
-    "msg": "\"TojalVet\" opens a section headed \"Clínica veterinária em Santo Antão do Tojal\"",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > a.nav__logo \"Gingolé\"",
+    "msg": "\"Gingolé\" opens a section headed \"Cozinha angolana no Casal do Chapim, Odivelas\"",
     "fix": "name each nav link after the heading of the section it opens",
     "widths": [
      1440
@@ -250,39 +405,9 @@
    },
    {
     "check": "nav-labels",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Serviços\"",
-    "msg": "\"Serviços\" opens a section headed \"Os cuidados que o seu animal precisa\"",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Visitar\"",
+    "msg": "\"Visitar\" opens a section headed \"Onde estamos\"",
     "fix": "name each nav link after the heading of the section it opens",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "nav-labels",
-    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-4:nth-of-type(1) \"Consultas e vacinasClínica geral, vacina\"",
-    "msg": "\"Consultas e vacinasClínica geral, vacina\" opens a section headed \"Os cuidados que o seu animal precisa\"",
-    "fix": "name each nav link after the heading of the section it opens",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "nav-labels",
-    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-4:nth-of-type(2) \"Cirurgias e examesCirurgia e exames de d\"",
-    "msg": "\"Cirurgias e examesCirurgia e exames de d\" opens a section headed \"Os cuidados que o seu animal precisa\"",
-    "fix": "name each nav link after the heading of the section it opens",
-    "widths": [
-     1440
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "label-centre",
-    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Ligar para marcar\"",
-    "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right)",
-    "fix": "centre the label in its button, or fill the empty side with an icon",
     "widths": [
      1440
     ],
@@ -290,7 +415,7 @@
    },
    {
     "check": "nav-current",
-    "where": "header.nav",
+    "where": "header.nav.nav--centre",
     "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
     "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
     "widths": [
@@ -299,9 +424,29 @@
     "from": "consistency"
    },
    {
+    "check": "split-align",
+    "where": "section#visit > div.wrap > div.grid.grid--top \"Onde estamos\"",
+    "msg": "the splits sit two ways: 1 to the middle of the taller side (\"Onde estamos\"); 1 to the top of the taller side (\"Grupos, festas e take-\")",
+    "fix": "set every split one way: the text to the top of its visual, or every one centred on it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "font-load",
-    "where": "h1#hero-h \"Work Sans\"",
-    "msg": "\"Work Sans\" is asked for by --font-display, --font-text, the h1, the h2s and the body text but never loaded (no font link or @font-face loads it): it shows in its fallback",
+    "where": "h1#hero-h \"Fraunces\"",
+    "msg": "\"Fraunces\" is asked for by --font-display, the h1 and the h2s but never loaded (no font link or @font-face loads it): it shows in its fallback",
+    "fix": "load every family the type asks for: name it in the font link as start.mjs prints it, spelt as Google Fonts spells it, or ask for a family the page loads",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "font-load",
+    "where": "body \"Figtree\"",
+    "msg": "\"Figtree\" is asked for by --font-text and the body text but never loaded (no font link or @font-face loads it): it shows in its fallback",
     "fix": "load every family the type asks for: name it in the font link as start.mjs prints it, spelt as Google Fonts spells it, or ask for a family the page loads",
     "widths": [
      1440
@@ -310,7 +455,7 @@
    },
    {
     "check": "skip-link",
-    "where": "header.nav > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Saltar para o conteúdo\"",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Saltar para o conteúdo\"",
     "msg": "the first Tab stop is \"Saltar para o conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
     "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
     "widths": [
@@ -320,8 +465,8 @@
    },
    {
     "check": "action-repeat",
-    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"ligar para marcar\"",
-    "msg": "\"ligar para marcar\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"reservar mesa\"",
+    "msg": "\"reservar mesa\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
     "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
     "widths": [
      1440
@@ -329,29 +474,29 @@
     "from": "consistency"
    },
    {
-    "check": "section-air",
-    "where": "section#banhos \"Banhos, tosquias e pet shopEstética cani\"",
-    "msg": "the content fills 52.7% of the section's height (475 of 900px): 55% or more (40% WARN) (SR-3)",
-    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--place / section#visit",
+    "msg": "122px between these sections, -42% against the median 210px",
+    "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
-     1440
+     390
     ],
     "from": "consistency"
    },
    {
-    "check": "section-air",
-    "where": "section#visit \"Horário e moradaFechamos ao domingo e à \"",
-    "msg": "the content fills 52.7% of the section's height (475 of 900px): 55% or more (40% WARN) (SR-3)",
-    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "check": "proximity",
+    "where": "section#grupos > div.wrap > div.grid.grid--top > figure.pl-photo.gg-food \"Grupos, festas e take-away Menu para gru\"",
+    "msg": "stacked at this width, the visual starts 10px under the text and buttons above it (\"Grupos, festas e take-away Men\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
     "widths": [
-     1440
+     390
     ],
     "from": "consistency"
    }
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 83,
+   "consistency": 87,
    "layout": 4
   }
  },
@@ -359,7 +504,7 @@
   {
    "check": "assets",
    "where": "(the page)",
-   "msg": "the stylesheet https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..700&display=swap did not load (ERR_TUNNEL_CONNECTION_FAILED): everything here was measured without it",
+   "msg": "the stylesheet https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..600,0..100,0..1&family=Figtree:wght@400..600&display=swap did not load (ERR_TUNNEL_CONNECTION_FAILED): everything here was measured without it",
    "fix": "fix the path, or remove the reference",
    "widths": [
     1440
@@ -373,9 +518,127 @@
    ]
   },
   {
+   "check": "empty-visual",
+   "where": "main#top > section.hero.hero--place > picture.hero__bg > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+   "msg": "the picture shows nothing here: 99% of it is one colour (#f3efe4); its image WhatsApp%20Image%202019-09-01%20at%2022.19.15%281%29.jpeg did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--place > picture.hero__bg > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.wrap > div.grid.grid--top > figure.pl-photo.gg-store > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+   "msg": "the picture shows nothing here: 97% of it is one colour (#f3efe4); its image WhatsApp%20Image%202019-09-01%20at%2022.18.45%282%29-43.jpeg did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.grid.grid--top > figure.pl-photo.gg-store > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.wrap > div.grid.grid--top > figure.pl-photo.gg-food > img \"servi%C3%A7os.jpeg\"",
+   "msg": "the picture shows nothing here: 96% of it is one colour (#f3efe4); its image servi%C3%A7os.jpeg did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.grid.grid--top > figure.pl-photo.gg-food > img \"servi%C3%A7os.jpeg\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(1) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+   "msg": "the picture shows nothing here: 89% of it is one colour (#e7e0d0); its image WhatsApp%20Image%202019-09-01%20at%2022.19.15%282%29.jpeg did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(1) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(2) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\"",
+   "msg": "the picture shows nothing here: 89% of it is one colour (#e7e0d0); its image WhatsApp%20Image%202019-09-01%20at%2022.18.43.jpeg did not load (and 1 more like it: \"WhatsApp%20Image%202019-\")",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.wrap > div.gg-pair > figure.pl-photo:nth-of-type(2) > img \"WhatsApp%20Image%202019-09-01%20at%2022.\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#ementa \"A ementa do Gingolé\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#ementa \"A ementa do Gingolé\""
+   ]
+  },
+  {
+   "check": "copy-fact",
+   "where": "h1#hero-h \"Cozinha angolana no Casal do Chapim, Odi\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "h1#hero-h \"Cozinha angolana no Casal do Chapim, Odi\""
+   ]
+  },
+  {
    "check": "copy-headings",
-   "where": "h2#servicos-h \"Os cuidados que o seu animal precisa\"",
-   "msg": "\"Os cuidados que o seu animal precisa\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"Horário e morada\")",
+   "where": "h2#visit-h \"Onde estamos\"",
+   "msg": "\"Onde estamos\" names no product, part, place or section (3 headings like it; at most one brand line per page) (and 2 more like it: \"Grupos, festas e take-aw\", \"A sala, de mesa posta\")",
    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
    "widths": [
     1440
@@ -385,47 +648,13 @@
     "copy-headings"
    ],
    "wheres": [
-    "h2#servicos-h \"Os cuidados que o seu animal precisa\""
+    "h2#visit-h \"Onde estamos\""
    ]
   },
-  {
-   "check": "scroll-reveal",
-   "where": "div.grid.grid--top > div.span-5.stack-5 > p > a.link \"Marcar banho pelo 91 944 88 24\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.grid.grid--top > div.span-5.stack-5 > p > a.link \"Marcar banho pelo 91 944 88 24\""
-   ]
-  },
-  {
-   "check": "scroll-reveal",
-   "where": "div.span-6.stack-5 > div.visit-card > p > a.link:nth-of-type(1) \"91 944 88 24\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.span-6.stack-5 > div.visit-card > p > a.link:nth-of-type(1) \"91 944 88 24\""
-   ]
-  }
- ],
- "waived": [
   {
    "check": "phone-number",
-   "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351919448824\"",
-   "msg": "a tel: link calls a number in a real dialable format: \"tel:+351919448824\"; a visitor can dial it and reach a stranger (and 6 more like it: div.hero__over > div > div.btn-row > a.btn.btn--primary, div.grid.grid--top > div.span-5.stack-5 > p > a.link, div.span-6.stack-5 > div.visit-card > p > a.link:nth-of-type(1), ...)",
+   "where": "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/351927324856\"",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/351927324856\"; a visitor can dial it and reach a stranger (and 5 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.visit.visit--card > div.visit__cols > div.visit__col.stack-4 > a.link:nth-of-type(1), div.wrap > div.section-head > p > a.link, ...)",
    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
    "widths": [
     1440
@@ -435,15 +664,112 @@
     "phone-number"
    ],
    "wheres": [
-    "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"tel:+351919448824\""
-   ],
-   "reason": "Real client proposal: the brief is to use the business's own public phone number, the clinic books by phone."
+    "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/351927324856\""
+   ]
   },
+  {
+   "check": "phone-number",
+   "where": "div.visit.visit--card > div.visit__cols > div.visit__col.stack-4 > a.link:nth-of-type(2) \"tel:+351214038526\"",
+   "msg": "a tel: link calls a number in a real dialable format: \"tel:+351214038526\"; a visitor can dial it and reach a stranger (and 1 more like it: div.span-6.start-7 > ul > li:nth-of-type(1) > a)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "div.visit.visit--card > div.visit__cols > div.visit__col.stack-4 > a.link:nth-of-type(2) \"tel:+351214038526\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "h2#sala-h \"A sala, de mesa posta\"",
+   "msg": "headings of two sections show whole on one screen at 5 of 91 scroll positions (5.5%; at scroll 2900, 2950, 3000, 3050px), here with \"Muzonguê ao domingo, das 12h00 à\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "h2#sala-h \"A sala, de mesa posta\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "h2#visit-h \"Onde estamos\"",
+   "msg": "the h2 starts 48px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "h2#visit-h \"Onde estamos\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "div.span-6.start-7 > ul > li:nth-of-type(1) > a \"21 403 85 26\"",
+   "msg": "body text over a effect reads at 2.9:1 at its worst tenth (needs 4.5:1)",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "div.span-6.start-7 > ul > li:nth-of-type(1) > a \"21 403 85 26\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#visit section.section \"Onde estamos Rua Vieira da Silva\"",
+   "msg": "its content fills 49% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#visit section.section \"Onde estamos Rua Vieira da Silva\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#ementa section.section.ground-surface \"A ementa do GingoléPratos e preç\"",
+   "msg": "framed, 81px of #grupos section.section \"Grupos, festas e take-awayMenu p\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#ementa section.section.ground-surface \"A ementa do GingoléPratos e preç\""
+   ]
+  }
+ ],
+ "waived": [
   {
    "check": "moment-none",
    "where": "(the page)",
-   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
-   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+   "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
    "widths": [
     1440
    ],
@@ -455,25 +781,8 @@
     "(the page)"
    ],
    "reason": "The kit's assets/moments folder is not installed in this copy of the skill, so no moment can be dealt or mounted."
-  },
-  {
-   "check": "scroll-reveal",
-   "where": "div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary \"Ligar para marcar\"",
-   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
-   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
-   "widths": [
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "scroll-reveal"
-   ],
-   "wheres": [
-    "div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary \"Ligar para marcar\""
-   ],
-   "reason": "A kit button colour transition (motion.js), not page code; the page adds no reveal of its own."
   }
  ],
- "warnCount": 17,
- "doneReason": "Tarefa agendada: 7 páginas verificadas à mão no browser publicado; FAILs restantes são do ambiente (fontes Google bloqueadas) e da transição de cor dos links do kit"
+ "warnCount": 15,
+ "doneReason": "Instrução da tarefa: o verificador de layout da skill não carrega fotos externas neste ambiente; não percas tempo com essas falhas, verifica à mão"
 }

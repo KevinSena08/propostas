@@ -1,10 +1,10 @@
 {
- "page": "tojalvet/index.html",
+ "page": "gingole/index.html",
  "dir": "/home/claude/propostas",
- "kind": "service",
- "start": "2026-12-15T19:07:18.018Z",
+ "kind": "place",
+ "start": "2026-12-16T14:29:01.410Z",
  "by": "start.mjs",
  "url": null,
- "category": "clínica veterinária",
- "primary": "Ligar para marcar"
+ "category": "restaurante angolano",
+ "primary": "Reservar mesa"
 }
